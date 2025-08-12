@@ -1,0 +1,263 @@
+/* ========== GLOBAL ========== */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-y: auto;
+    overflow-x: hidden !important; 
+
+}
+
+#root {
+  width: 100%;
+  padding: 1rem;
+  margin: 0 auto;
+  text-align: left;
+  box-sizing: border-box;
+  padding-top: 80px; /* Add spacing for navbar */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 1rem;
+  font-weight: bold;
+  color: inherit;
+}
+
+/* ========== NAVBAR FIX ========== */
+/* ========== NAVBAR FIX ========== */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px; /* fixed height for consistency */
+  background: white;
+  z-index: 1000;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* ========== CARDS ========== */
+.card {
+  padding: 1.5rem;
+  background: var(--bg-form);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.5rem;
+}
+
+/* ========== BUTTONS ========== */
+button {
+  padding: 0.6rem 1.2rem;
+  background-color: var(--bg-button);
+  color: var(--color-button-text);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  width: auto;
+  text-align: center;
+}
+
+button:hover {
+  background-color: var(--bg-button-hover);
+}
+
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(30, 58, 138, 0.6);
+}
+
+button .hover-bg {
+  opacity: 0.2;
+}
+
+/* ========== TUTOR LIST ========== */
+.tutor-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  justify-items: stretch;
+  align-items: start;
+  padding: 1rem 0 3rem;
+  width: 100%;
+  box-sizing: border-box;
+    overflow-y: visible; /* No visible scroll inside the grid */
+    overflow-x: hidden !important; 
+
+}
+
+
+.tutor-card-row {
+  width: 90%;
+  min-height: 350px;
+  max-height: 350px;
+  padding: 1rem;
+  border-radius: 10px;
+  background: var(--bg-form);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+
+}
+
+
+.tutor-card-row:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.avatar-sm {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.8rem;
+}
+
+.tutor-details h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.price-rating {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+.view-btn {
+  margin-top: auto;
+  padding: 0.5rem 1rem;
+  background: var(--bg-button);
+  color: var(--color-button-text);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.view-btn:hover {
+  background: var(--bg-button-hover);
+}
+
+/* ========== INPUTS ========== */
+input, textarea, select {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-color-light);
+  background-color: var(--bg-input);
+  color: var(--color-form-text);
+  width: 100%;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #1e3a8a;
+  box-shadow: 0 0 4px rgba(30, 58, 138, 0.6);
+}
+
+/* ========== DARK MODE ========== */
+html.dark body {
+  background-color: #121212;
+  color: #eeeeee;
+}
+
+:root {
+    padding-top: 70px; /* slightly larger than nav height */
+
+  --bg-tabs: #f3f3f3;
+  --bg-active-tab: #0073bb;
+  --color-active-tab-text: white;
+  --color-tab-text: black;
+  --bg-form: #ffffff;
+  --bg-input: #f5f5f5;
+  --color-form-text: #000;
+  --color-placeholder: #888;
+  --bg-button: #9B1B30;
+  --bg-button-hover: #7a1625;
+  --color-button-text: white;
+  --border-color-light: #ccc;
+  --bg-google: #3b76d6;
+  --bg-google-hover: #357ae8;
+}
+
+html.dark {
+  --bg-tabs: #222;
+  --bg-active-tab: #0a84ff;
+  --color-active-tab-text: #fff;
+  --color-tab-text: #ddd;
+  --bg-form: #1e1e1e;
+  --bg-input: #2c2c2c;
+  --color-form-text: #eee;
+  --color-placeholder: #aaa;
+  --bg-button: #333;
+  --bg-button-hover: #555;
+  --color-button-text: #fff;
+  --bg-google: #5b9dff;
+  --bg-google-hover: #4285f4;
+}
+
+.tab-content {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.tab-content.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.tutor-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  width: 100%;
+  margin-top: auto;
+}
+
+.tutor-actions button {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Style for View button */
+.view-btn {
+  background-color: #9B1B30;
+  color: white;
+}
+
+/* Style for Book button */
+.book-btn {
+  background-color: #9B1B30;
+  color: white;
+}
+
+.tutor-actions button:hover {
+  background-color: #7a1625; 
+}
